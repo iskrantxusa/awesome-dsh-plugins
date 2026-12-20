@@ -33,36 +33,6 @@
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
-      "repo": "1194868144/dsh-aurora-theme",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 0,
-      "description": "Dual-mode Aurora Frost (light) & Aurora Night (dark) frosted glassmorphism theme plugin for DeepSeek Harness (DSH).",
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
-      "repo": "16bh/dsh-ginkgo-theme",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 0,
-      "description": "沉浸式银杏林、暖金阅读遮罩与缓落银杏叶的 DSH 主题",
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
-      "repo": "16moonrise/dsh-theme-antigravity",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 1,
-      "description": "Antigravity Dark theme skin for DeepSeek Harness Desktop",
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
       "repo": "23J1633/DSH-PC-Manager",
       "sources": [
         "github-topic"
@@ -101,40 +71,6 @@
       "description": "DeepSeek Harness 的启动界面与启动动画插件",
       "discovered": "2026-11-02",
       "note": "same description as QIFANAI/dsh-startup-screen, listed first but with fewer stars: which is the original?"
-    },
-    {
-      "repo": "7tkt9zvyv7-cyber/lime-signal-theme",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 1,
-      "description": "LIME SIGNAL · 荧光信号 — a purely visual industrial-neon theme for DeepSeek Harness: cobalt accents, original spray-paint art, accessibility preferences and a runtime DSH version adapter. Optional extras ",
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
-      "repo": "A1311981684/dsh-air-glass-theme",
-      "sources": [
-        "github-topic",
-        "npm-feed"
-      ],
-      "stars": 0,
-      "description": "Air Glass — an Apple-inspired air-and-glass theme for the DeepSeek Harness web UI.",
-      "discovered": "2026-12-19",
-      "npm": "dsh-air-glass-theme",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
-      "repo": "adamcjm/dsh-workbuddy-sky-theme",
-      "sources": [
-        "github-topic",
-        "npm-feed"
-      ],
-      "stars": 0,
-      "description": "WorkBuddy-style theme for DeepSeek Harness: sky-blue light palette and deep-slate dark palette extracted from WorkBuddy 5.13.1.",
-      "discovered": "2026-12-19",
-      "npm": "dsh-workbuddy-sky-theme",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
       "repo": "aditya-deokar/dsh-software-factory",
@@ -196,6 +132,17 @@
       "note": "cordis plugin with no dsh manifest"
     },
     {
+      "repo": "AleksRoyal/dsh-gigachat",
+      "sources": [
+        "github-topic",
+        "npm-search"
+      ],
+      "stars": 0,
+      "description": "GigaChat models for DeepSeek Harness (DSH): native LLM adapter for Cloud.ru Foundation Models (OpenAI-compatible, API key) and Sber GigaChat API (OAuth, function calling), with streaming, tools, model",
+      "discovered": "2026-12-19",
+      "npm": "dsh-gigachat"
+    },
+    {
       "repo": "alexeulabs/dsh-red",
       "sources": [
         "github-topic"
@@ -214,19 +161,6 @@
       "description": "Billion Context для DSH: сжатие истории перед сменой модели и русский интерфейс.",
       "discovered": "2026-12-19",
       "note": "cordis plugin with no dsh manifest"
-    },
-    {
-      "repo": "aliasmaya/dsh-eva-theme",
-      "sources": [
-        "github-topic",
-        "npm-search",
-        "npm-feed"
-      ],
-      "stars": 0,
-      "description": "Evangelion skin for DeepSeek Harness Desktop: an Original orange-on-black dark scheme and a DeepSeek-blue-on-white light scheme, with a tactical status bar, scanline texture and a hex-field empty stat",
-      "discovered": "2026-12-19",
-      "npm": "dsh-eva-theme",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
       "repo": "Alicex7777/dsh-theme-colors",
@@ -312,6 +246,15 @@
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
+      "repo": "Archmonger/dsh-claude-native",
+      "npm": "dsh-claude-native",
+      "sources": [
+        "npm-feed"
+      ],
+      "description": "Claude Native provider for DeepSeek Harness, following opencode's official Claude Agent SDK approach. Typically >90% prompt-cache hit in steady state, and follows Anthropic's current authentication an",
+      "discovered": "2026-12-19"
+    },
+    {
       "repo": "argszero/cordis-plugin-session-audit",
       "npm": "@argszero/cordis-plugin-session-audit",
       "sources": [
@@ -352,39 +295,6 @@
       "note": "cordis plugin with no dsh manifest"
     },
     {
-      "repo": "Aviatorxx/dsh-theme-anastasia",
-      "sources": [
-        "github-topic",
-        "npm-search",
-        "npm-feed"
-      ],
-      "stars": 0,
-      "description": "Dynamic Genshin Impact Cryo Archon Tsaritsa (Anastasya / Anastasia) theme for DeepSeek Harness: 4 HD scenes with adaptive palettes, custom MP4/WebM/GIF video wallpapers, dual-canvas 60fps snow & cryo ",
-      "discovered": "2026-12-19",
-      "npm": "dsh-theme-anastasia",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
-      "repo": "AZEX000/dsh-endfield-theme",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 0,
-      "description": "Endfield-flavoured industrial theme for the DeepSeek Harness Web UI.",
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
-      "repo": "bigguazi/dsh-qoder-workbench-theme",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 0,
-      "description": "Unofficial Qoder CN 0.6.9 palettes for DeepSeek Harness — Forest, Mint, Bee and Parchment, 132 theme tokens per palette with a sidebar switcher.",
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
       "repo": "billbill2012/dsh-superagent-redmine",
       "sources": [
         "github-topic"
@@ -393,16 +303,6 @@
       "description": "Redmine Source plugin for dsh-superagent: issues/comments → tickets, images readable, results written back as notes.",
       "discovered": "2026-11-03",
       "note": "cordis plugin with no dsh manifest"
-    },
-    {
-      "repo": "BlueFish-01/dsh-theme-edith",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 0,
-      "description": "HALLO, VISION SENT ME ! I'M EDITH",
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
       "repo": "Buddhilive/buddhi-ai-harness",
@@ -435,26 +335,6 @@
       "note": "a distribution of dsh: the tree carries dsh's own apps/cli/src/sdk-source.cordis.patch.yml, and nothing outside that copy declares a dsh manifest, a skill, or a patch"
     },
     {
-      "repo": "byok123g-debug/dsh-theme-claude-code",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 1,
-      "description": "Claude Code flavored theme plugin for DeepSeek Harness: warm palette, mono type, corner dots, fake subscription.",
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
-      "repo": "ByronYe/byron-theme",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 0,
-      "description": "Byron Theme Workbench — One Dark theme and appearance controls for the DeepSeek Harness Web GUI.",
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
       "repo": "ByteArbor/dsh-whale-isle-wallpaper",
       "sources": [
         "github-topic",
@@ -475,6 +355,24 @@
       "description": "DSH Web settings card for the Winuxsh shell provider",
       "discovered": "2026-11-03",
       "note": "a distribution of dsh: the tree carries dsh's own packages/bundle/base/cordis.patch.yml, and nothing outside that copy declares a dsh manifest, a skill, or a patch"
+    },
+    {
+      "repo": "carrmic/gmail-harness-connector",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Gmail Connector — DeepSeek Harness (DSH) plugin with multi-account Gmail tools, encrypted credentials, settings, and approvals",
+      "discovered": "2026-12-19"
+    },
+    {
+      "repo": "carrmic/google-workspace-harness-connector",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Google Workspace Connector — DeepSeek Harness (DSH) plugin (fork of mahmadali91/dsh-google-workspace)",
+      "discovered": "2026-12-19"
     },
     {
       "repo": "CCC-guodong/dsh-preflight-gate",
@@ -517,26 +415,6 @@
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
-      "repo": "chinleez/astra-skin",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 1,
-      "description": "Astra Terminal — a sci-fi skin plugin for DeepSeek Harness: animated holographic navigator, Web Audio sound effects, glitch/ripple/spark effects and idle-calm performance.",
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
-      "repo": "chnanxu/dsh-theme-siji",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 0,
-      "description": "四时 Siji：DeepSeek Harness Web 四季主题，提供自动换季、明暗配色、WebGPU 天气与磨砂玻璃输入框。",
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
       "repo": "chokingson/dsh-travel-wallpaper",
       "sources": [
         "github-topic"
@@ -568,6 +446,15 @@
       "note": "cordis plugin with no dsh manifest"
     },
     {
+      "repo": "CoolWind-NightRain/dsh-usage-bookkeep-widget",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "DeepSeek Harness 侧边栏底部余额与用量挂件：余额、今日 token/金额、峰谷倒计时、近 7 日账单浮层。",
+      "discovered": "2026-12-19"
+    },
+    {
       "repo": "crazyizzy/dsh-token-callus",
       "sources": [
         "github-topic"
@@ -584,16 +471,6 @@
       "stars": 0,
       "discovered": "2026-12-19",
       "note": "cordis plugin with no dsh manifest"
-    },
-    {
-      "repo": "crispy-A/dsh-megastructure-theme",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 0,
-      "description": "Megastructure art theme for DeepSeek Harness — a moss-covered lunar ring, cobalt ridges and a lichen-green valley.",
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
       "repo": "CS-Ryan/dsh-player",
@@ -666,18 +543,6 @@
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
-      "repo": "DamonYanglong/dsh-dream-skin",
-      "sources": [
-        "github-topic",
-        "npm-feed"
-      ],
-      "stars": 0,
-      "description": "Background-image skin plugin for the DeepSeek Harness web GUI: asset-pipeline backgrounds + ctx.theme override-layer token rebinding + scrim stylesheet, with ZIP import and a DreamSkin.cc gallery brow",
-      "discovered": "2026-12-19",
-      "npm": "dsh-dream-skin-gallery",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
       "repo": "dashitongzhi/dsh-config-webdav-sync",
       "sources": [
         "github-topic"
@@ -686,19 +551,6 @@
       "description": "DSH (DeepSeek Harness) plugin: bidirectional WebDAV sync for DSH configuration (providers, plugins, prompts, skills). Excludes sessions and credentials. Design inspired by farion1231/cc-switch sync pr",
       "discovered": "2026-09-29",
       "note": "cordis plugin with no dsh manifest"
-    },
-    {
-      "repo": "DawnFz/dsh-antigravity-theme",
-      "sources": [
-        "github-topic",
-        "npm-search",
-        "npm-feed"
-      ],
-      "stars": 2,
-      "description": "Google Antigravity 风格的 DSH 主题插件，提供双色界面、悬浮画布、250px 侧栏、模型厂商图标、离线字体、Markdown 排版、输入框平滑光标和本地消息轻盈入场（实验性）。",
-      "discovered": "2026-12-19",
-      "npm": "dsh-antigravity-theme",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
       "repo": "Dax233/dsh-provider-aliases",
@@ -782,6 +634,15 @@
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
+      "repo": "Dreftian/dsh-antigravity",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Antigravity y Google AI Studio como proveedor de modelos con panel lateral para DeepSeek Harness",
+      "discovered": "2026-12-19"
+    },
+    {
       "repo": "drliuhuan/dsh-plugin-agy-bg",
       "sources": [
         "github-topic",
@@ -795,14 +656,13 @@
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
-      "repo": "DX3906-0/ClannadTheme",
+      "repo": "dxz-ai/dsh-relay-pool",
+      "npm": "dsh-relay-pool",
       "sources": [
-        "github-topic"
+        "npm-feed"
       ],
-      "stars": 0,
-      "description": "把《CLANNAD》的坂道搬进你的工作台 — 六位角色主题，支持 WorkBuddy 与 DeepSeek Harness（DSH）",
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
+      "description": "Browser-login model relay pool for DSH Go: WorkBuddy CN/International + JoyCode, with multi-account pool.",
+      "discovered": "2026-12-19"
     },
     {
       "repo": "echo-whale/dsh-phone-notify",
@@ -867,14 +727,13 @@
       "note": "a distribution of dsh: the tree carries dsh's own apps/cli/src/sdk-source.cordis.patch.yml, and nothing outside that copy declares a dsh manifest, a skill, or a patch"
     },
     {
-      "repo": "ff0724/dsh-hakimi-theme",
+      "repo": "Fernweh2026/soup-manifest",
       "sources": [
         "github-topic"
       ],
       "stars": 0,
-      "description": "DSH的哈基米主题插件,非常可爱",
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
+      "description": "海龟汤显影 (soup-manifest)：通过海龟汤式逆向工程与 DFS 多分支追问，把只言片语显化为完整情景图谱（兼容 Antigravity / TaroBird / DSH）",
+      "discovered": "2026-12-19"
     },
     {
       "repo": "fictionking/dsh-running-theme",
@@ -901,6 +760,15 @@
       "note": "a distribution of dsh: the tree carries dsh's own apps/cli/src/sdk-source.cordis.patch.yml, and nothing outside that copy declares a dsh manifest, a skill, or a patch"
     },
     {
+      "repo": "fluffycats31/DeepSeek-v4.1-flash-1214-Jailbreak",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Short and concise jailbreak for DeepSeek-v4.1-flash-1214.",
+      "discovered": "2026-12-19"
+    },
+    {
       "repo": "fufankeji/FF-FDE-Delivery-Workbench",
       "sources": [
         "github-topic"
@@ -920,19 +788,6 @@
       "description": "Restyles the Better Sidebar panel with Windows XP chrome for the XP Luna skin.",
       "discovered": "2026-12-08",
       "npm": "dsh-xp-sidebar-skin",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
-      "repo": "FYTG-Sprite/dsh-shenhai-skin",
-      "sources": [
-        "github-topic",
-        "npm-search",
-        "npm-feed"
-      ],
-      "stars": 0,
-      "description": "Dynamic video skin for DeepSeek Harness: loop a local video as a translucent, glass-tinted app wallpaper. · DSH 动态皮肤：将本地视频循环播放为半透明毛玻璃界面背景。",
-      "discovered": "2026-12-08",
-      "npm": "dsh-shenhai-skin",
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
@@ -1038,6 +893,15 @@
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
+      "repo": "haxsysgit/Haxjobs",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 1,
+      "description": "HaxJobs: an employment agent that runs a serious job search with you. Built in public.",
+      "discovered": "2026-12-19"
+    },
+    {
       "repo": "helibeiqi/dsh-memory-projection",
       "sources": [
         "github-topic"
@@ -1046,16 +910,6 @@
       "description": "Hot-pluggable memory-projection scheduling framework for DeepSeek Harness (dsh): pure-function projection strategies + a runtime invariant guard, built on the cordis plugin kernel.",
       "discovered": "2026-09-29",
       "note": "cordis plugin with no dsh manifest"
-    },
-    {
-      "repo": "hellokaton/dsh-y2k-themes",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 0,
-      "description": "9 retro 2006-2010 QQ / QZone / QQ Farm / QQ Pet full skins (light & dark) for DeepSeek Harness (Desktop & Web)",
-      "discovered": "2026-12-08",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
       "repo": "herlzimay-sudo/cute-wallpaper-engine",
@@ -1099,26 +953,6 @@
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
-      "repo": "Hy-ou/dsh-theme-levitate",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 0,
-      "description": "LEVITATE - deep-space breathing glass theme plugin for DeepSeek Harness (DSH). Drifting halftone particles, frosted-glass chrome, live tuner panel.",
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
-      "repo": "IdrisMalik/dsh-geist-theme",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 0,
-      "description": "Geist Theme for DSH: Vercel's Geist design system as a native DeepSeek Harness theme.",
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
       "repo": "iemgnod/dsh-shark-bg",
       "sources": [
         "github-topic"
@@ -1146,6 +980,15 @@
       "stars": 0,
       "discovered": "2026-11-16",
       "note": "a distribution of dsh: the tree carries dsh's own packages/bundle/web-app/cordis.patch.yml, and nothing outside that copy declares a dsh manifest, a skill, or a patch"
+    },
+    {
+      "repo": "ifzc/dsh-newapi-balance",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "DSH plugin: a compact icon and balance below the composer for any New API site.",
+      "discovered": "2026-12-19"
     },
     {
       "repo": "illusionaries/dsh-running-whale-skin",
@@ -1186,15 +1029,6 @@
       "note": "cordis plugin with no dsh manifest"
     },
     {
-      "repo": "itachi456-glit/dsh-sapphire-skin",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 3,
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
       "repo": "Jabberwocky238/deepseek-harness",
       "npm": "@jabberwocky238/dsh-session-manager",
       "sources": [
@@ -1204,18 +1038,6 @@
       "description": "Session interaction recording: the session-manager capability and its SQLite/PostgreSQL storage backend",
       "discovered": "2026-11-03",
       "note": "a distribution of dsh: the tree carries dsh's own apps/cli/src/sdk-source.cordis.patch.yml, and nothing outside that copy declares a dsh manifest, a skill, or a patch"
-    },
-    {
-      "repo": "JesBrian/dsh-theme-qanta-hud",
-      "sources": [
-        "github-topic",
-        "npm-feed"
-      ],
-      "stars": 0,
-      "description": "Qan[T]-style HUD boot animation, cockpit wallpaper with ambient light effect and sky-blue palette for DeepSeek Harness.",
-      "discovered": "2026-12-19",
-      "npm": "dsh-theme-qanta-hud",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
       "repo": "jiabei20031104/dsh_theme_terraria",
@@ -1282,16 +1104,6 @@
       "note": "a distribution of dsh: the tree carries dsh's own deepseek-harness/apps/cli/src/sdk-source.cordis.patch.yml, and nothing outside that copy declares a dsh manifest, a skill, or a patch"
     },
     {
-      "repo": "johnshere/pixel-wallpaper",
-      "npm": "dsh-pixel-wallpaper",
-      "sources": [
-        "npm-feed"
-      ],
-      "description": "像素背景：在 DSH Web 整窗底层铺一层算法实时生成的灰白像素格背景。",
-      "discovered": "2026-12-08",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
       "repo": "jonah791/dsh-agent-ask-timeout",
       "sources": [
         "github-topic"
@@ -1300,16 +1112,6 @@
       "discovered": "2026-11-02",
       "note": "cordis plugin with no dsh manifest",
       "description": "给宿主的 ask_user_question 补「长时间无回答即跳过」：挂在 user-questions/request 公开 waterfall 上，race(人类回答, 超时)，超时抛出语义清晰的错误让 agent 继续——不改宿主 packages/ 一个字节"
-    },
-    {
-      "repo": "Junge859/dsh-netease-theme",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 1,
-      "description": "网易云光影主题：播放网易云音乐时按专辑封面取色生成流动光影背景的 DeepSeek Harness 插件",
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
       "repo": "kkutysllb/QiLin",
@@ -1343,16 +1145,6 @@
       "discovered": "2026-09-29",
       "note": "looks like a theme; belongs in awesome-dsh-themes",
       "npm": "dsh-whale-particles-bg"
-    },
-    {
-      "repo": "lczment/dsh-theme-endfield",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 1,
-      "description": "Arknights: Endfield themed UI and Watch command hub for DeepSeek Harness",
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
       "repo": "leesama/dsh-compact",
@@ -1418,16 +1210,6 @@
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
-      "repo": "liuziddd/dsh-theme-Simpleline",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 0,
-      "description": "DeepSeek Harness web theme: industrial editorial look with cream paper, ink text, signal-yellow accents, contour background, watermark, and a compact balance / today-usage / peak-off-peak capsule.",
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
       "repo": "lixinpeng139/dsh-ascii-video-background",
       "sources": [
         "github-topic"
@@ -1435,19 +1217,6 @@
       "stars": 0,
       "description": "Live ASCII character-video wallpaper for DeepSeek Harness, with a bundled default video and a Settings page for your own clips.",
       "discovered": "2026-11-07",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
-      "repo": "lixinyue1218/dsh-theme-four-gentlemen",
-      "sources": [
-        "github-topic",
-        "npm-search",
-        "npm-feed"
-      ],
-      "stars": 1,
-      "description": "Chinese four-gentlemen (梅兰竹菊) themes for DeepSeek Harness Desktop: four palettes, paper texture, background art, per-role fonts, lunar colophon and spare seal.",
-      "discovered": "2026-12-19",
-      "npm": "@lixinyue1218/dsh-theme-four-gentlemen",
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
@@ -1493,14 +1262,25 @@
       "note": "an application built on dsh: a private package.json that depends on @deepseek-ai/dsh itself, and nothing in the tree declares a dsh manifest, a skill, or a patch"
     },
     {
-      "repo": "lodineD/dsh-skin-Iodine",
+      "repo": "Lokkie-s-Org/dsh-avs-toolkit",
+      "npm": "@lokkie-s-org/dsh-avs-toolkit",
       "sources": [
-        "github-topic"
+        "npm-search",
+        "npm-feed"
+      ],
+      "description": "AVS Toolkit — the avs_exec tool, the avs MCP connection, and the bundled VM session coordination and review skills for DeepSeek Harness",
+      "discovered": "2026-12-19"
+    },
+    {
+      "repo": "Lokkie-s-Org/dsh-chatgpt-codex-rotation",
+      "sources": [
+        "github-topic",
+        "npm-feed"
       ],
       "stars": 0,
-      "description": "Iodine skin for DeepSeek Harness: four on-demand backdrop loops behind glass surfaces, with Ink/Youlin/Caomo/Frost palettes.",
+      "description": "Multi-account ChatGPT (Codex) carousel over the pi-ai openai-codex route: per-account credential masters, quota-aware rotation, one harness-visible connection",
       "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
+      "npm": "@lokkie-s-org/dsh-chatgpt-codex-rotation"
     },
     {
       "repo": "LosEcher/dsh-terminal-render",
@@ -1541,6 +1321,15 @@
       "description": "Single-file Node.js gateway in front of dsh web: auth gate, multi-host routing, admin console, in-place upgrades, SWR cache",
       "discovered": "2026-12-08",
       "note": "an application built on dsh: a private package.json that depends on @deepseek-ai/dsh itself, and nothing in the tree declares a dsh manifest, a skill, or a patch"
+    },
+    {
+      "repo": "macnversion/dsh-drawnix",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Unofficial Drawnix whiteboards for DeepSeek Harness: right-sidebar tab, workspace autosave, and an Agent board tool.",
+      "discovered": "2026-12-19"
     },
     {
       "repo": "Maigic-AI/dsh-auto-recover",
@@ -1616,6 +1405,15 @@
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
+      "repo": "Mr-Bingoo/seeu-computeruse",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 14,
+      "description": "SeeU: let AI see and operate apps on your Mac, Windows or Linux PC in the background, without taking your mouse.",
+      "discovered": "2026-12-19"
+    },
+    {
       "repo": "mrthanlon/deepseek-harness",
       "npm": "@mrthanlon/dsh-client-ui-renderer",
       "sources": [
@@ -1624,6 +1422,15 @@
       "description": "Browser UI renderer: React slot bindings, ctx.uiRenderer, and the assembled application root",
       "discovered": "2026-11-03",
       "note": "a distribution of dsh: the tree carries dsh's own apps/cli/src/sdk-source.cordis.patch.yml, and nothing outside that copy declares a dsh manifest, a skill, or a patch"
+    },
+    {
+      "repo": "mutucun/dsh-Linux-Computer-Use",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Computer Use for DeepSeek Harness on Arch Linux and niri.",
+      "discovered": "2026-12-19"
     },
     {
       "repo": "mux9056-bot/dsh-theme",
@@ -1643,18 +1450,6 @@
       "stars": 0,
       "description": "DeepSeek Harness web plugin: a cyberpunk skin for the sidebar and icon buttons, plus a custom background image - managed from the Settings panel.",
       "discovered": "2026-09-29",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
-      "repo": "mxl447676280/dsh-theme-four-seasons",
-      "sources": [
-        "github-topic",
-        "npm-feed"
-      ],
-      "stars": 0,
-      "description": "四季环境特效与季节性背景：春樱、夏萤、秋枫、冬雪。背景通过官方 theme token 体系生效，覆盖页面、卡片、对话气泡与输入框，不改布局。",
-      "discovered": "2026-12-19",
-      "npm": "dsh-theme-four-seasons",
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
@@ -1697,19 +1492,6 @@
       "note": "install path proven, but no usable description upstream"
     },
     {
-      "repo": "niltavi/niltavi-dsh-theme",
-      "sources": [
-        "github-topic",
-        "npm-search",
-        "npm-feed"
-      ],
-      "stars": 0,
-      "description": "Niltavi UI colour theme for the DeepSeek Harness client.",
-      "discovered": "2026-12-19",
-      "npm": "niltavi-dsh-theme",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
       "repo": "NoirHare/dsh-bundle",
       "npm": "@noirhare/dsh-directory-picker-browse",
       "sources": [
@@ -1729,16 +1511,13 @@
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
-      "repo": "nzyaltair/dsh-custom-theme",
+      "repo": "OrihaWeave/dsh-prompt-presets",
+      "npm": "@orifeather/dsh-prompt-presets",
       "sources": [
-        "github-topic",
         "npm-feed"
       ],
-      "stars": 1,
-      "description": "Custom theme studio plugin for DeepSeek Harness WebUI: multi-profile theme library, scheduled rotation, tiling & composition modes, directional scrims, glassmorphism, and per-profile overrides.",
-      "discovered": "2026-12-19",
-      "npm": "@nzyaltair/dsh-custom-theme",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
+      "description": "Adjust the system prompt before a conversation starts, switch between presets, and insert constructed user and assistant messages.",
+      "discovered": "2026-12-19"
     },
     {
       "repo": "OZONGO/dsh-background-compaction",
@@ -1780,16 +1559,6 @@
       "stars": 0,
       "discovered": "2026-12-08",
       "note": "cordis plugin with no dsh manifest"
-    },
-    {
-      "repo": "PandaHYY/dsh-snowdown-theme",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 0,
-      "description": "Snowdown theme for DeepSeek Harness: falling snow, a small winter scene, and snow-topped bubbles.",
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
       "repo": "pbadgpmeb22791-sketch/dsh-we-wallpaper",
@@ -1866,7 +1635,7 @@
       "sources": [
         "github-topic"
       ],
-      "stars": 1,
+      "stars": 2,
       "description": "P5 主题插件 · DeepSeek Harness 桌面 Web 界面",
       "discovered": "2026-12-19",
       "note": "looks like a theme; belongs in awesome-dsh-themes"
@@ -1952,16 +1721,6 @@
       "note": "cordis plugin with no dsh manifest"
     },
     {
-      "repo": "sghoztpc/dsh-chat-themes",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 0,
-      "description": "Aohkne/ai-chat-themes ported to DeepSeek Harness: 12 live ASCII wallpapers + 5 colour themes, plus 12 themes written for the harness",
-      "discovered": "2026-12-08",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
       "repo": "Sh1wu0814/dsh-chat-background",
       "sources": [
         "github-topic"
@@ -2021,6 +1780,15 @@
       "description": "dsh-pet 二创改动：长期事实记忆、记忆面板、主动搭话、可配置快捷键、只读「桌宠」预设（基于上游 v0.4.1）",
       "discovered": "2026-11-07",
       "note": "same description as cloud-tavel/dsh-pet-standalone, listed first but with fewer stars: which is the original?"
+    },
+    {
+      "repo": "SophiaData/DSH-WebBridge",
+      "npm": "@sophiadata-ai/dsh-webbridge",
+      "sources": [
+        "npm-feed"
+      ],
+      "description": "Use a signed-in web chat model from DSH through a controlled browser, and optionally expose DSH tools over MCP.",
+      "discovered": "2026-12-19"
     },
     {
       "repo": "Sostay/dsh-wallpaper",
@@ -2083,6 +1851,26 @@
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
+      "repo": "Stijnus/dsh-supabase",
+      "sources": [
+        "github-topic",
+        "npm-feed"
+      ],
+      "stars": 1,
+      "description": "Supabase plugin for DeepSeek Harness: Supabase's hosted MCP server with OAuth sign-in, plus the official Supabase and Postgres best-practices skills.",
+      "discovered": "2026-12-19",
+      "npm": "@stijnus/dsh-supabase"
+    },
+    {
+      "repo": "Sudaec/dsh-deepseek-wallet-footer",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "DeepSeek Harness plugin: shows your built-in DeepSeek balance above the sign-in row and refreshes it automatically.",
+      "discovered": "2026-12-19"
+    },
+    {
       "repo": "suixin-sky/dsh-Qagent-bot",
       "sources": [
         "github-topic"
@@ -2123,41 +1911,15 @@
       "note": "a distribution of dsh: the tree carries dsh's own apps/cli/src/sdk-source.cordis.patch.yml, and nothing outside that copy declares a dsh manifest, a skill, or a patch"
     },
     {
-      "repo": "Tavlo-dsh/tavlo-plugins-paper-theme",
-      "npm": "@tavlo-dsh/dsh-plugin-paper-theme",
-      "sources": [
-        "npm-search",
-        "npm-feed"
-      ],
-      "description": "DSH 的 iOS 圆角与纸面主题，支持任务看板单独切换",
-      "discovered": "2026-12-08",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
-      "repo": "TheStreamCode/deepseek-harness-theme-abyssal-whale",
+      "repo": "TheStreamCode/dsh-pod",
       "sources": [
         "github-topic",
-        "npm-search",
-        "npm-feed"
-      ],
-      "stars": 4,
-      "description": "OLED-first static pixel-art theme for DeepSeek Harness, with a hero whale, whale-tail chat backdrop, composer halo and Free Search palette",
-      "discovered": "2026-12-19",
-      "npm": "dsh-abyssal-whale",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
-      "repo": "tinb/dsh-theme-nier",
-      "sources": [
-        "github-topic",
-        "npm-search",
         "npm-feed"
       ],
       "stars": 0,
-      "description": "A NieR:Automata menu-inspired theme for the DeepSeek Harness Web client.",
+      "description": "Pod: Experts for DeepSeek Harness. Persistent custom expert agents with direct chats, private memory, opt-in routines, Gaze 3D portraits and native Agent Teams collaboration.",
       "discovered": "2026-12-19",
-      "npm": "dsh-theme-nier",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
+      "npm": "@thestreamcode/dsh-pod"
     },
     {
       "repo": "Tinghecui/deepseek-acp",
@@ -2189,18 +1951,6 @@
       "description": "AHV Holding profile bundle for the DeepSeek Harness (`dsh`). Rewires dsh-base to the AHV router (auto.ahvchat.com), pins a Vietnamese persona, and adds terminal-PTY, self-modification, Plugin Market, ",
       "discovered": "2026-11-03",
       "note": "a distribution of dsh: the tree carries dsh's own apps/cli/src/sdk-source.cordis.patch.yml, and nothing outside that copy declares a dsh manifest, a skill, or a patch"
-    },
-    {
-      "repo": "trhieu6179/dsh-theme-soft",
-      "sources": [
-        "github-topic",
-        "npm-feed"
-      ],
-      "stars": 1,
-      "description": "Light and dark theme for DeepSeek Harness with an accent colour picker (rose, blue, green, orange, purple, neutral), a Vietnamese/English/Simplified Chinese interface language synced with the DSH loca",
-      "discovered": "2026-12-19",
-      "npm": "dsh-theme-soft",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
       "repo": "Truly-Private/oh-my-deepseek-harness",
@@ -2243,6 +1993,14 @@
       "description": "Shared filesystem path helpers for the DeepSeek Harness",
       "discovered": "2026-11-03",
       "note": "a distribution of dsh: the tree carries dsh's own packages/bundle/base/cordis.patch.yml, and nothing outside that copy declares a dsh manifest, a skill, or a patch"
+    },
+    {
+      "repo": "uuzfumo-dev/dsh-plugin-suite",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "discovered": "2026-12-19"
     },
     {
       "repo": "validation-engineering/harness-verus",
@@ -2306,14 +2064,13 @@
       "note": "same description as healing1/dsh-usage-stats, listed first but with fewer stars: which is the original?"
     },
     {
-      "repo": "wanxi123w/dsh-theme-march7",
+      "repo": "wangzk/memsearch-with-rg",
       "sources": [
         "github-topic"
       ],
       "stars": 0,
-      "description": "三月七 · 长夜月：DeepSeek Harness 的昼夜双形态主题，粉白天青与暗红冷青随昼夜切换",
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
+      "description": "MemSearch plugin for DeepSeek Harness with hybrid vector + ripgrep raw-Markdown recall and automatic ripgrep provisioning",
+      "discovered": "2026-12-19"
     },
     {
       "repo": "War-God0108/dsh-dt-bg",
@@ -2343,7 +2100,7 @@
       "sources": [
         "github-topic"
       ],
-      "stars": 766,
+      "stars": 767,
       "description": "更自由的探索未至之境.",
       "discovered": "2026-10-26",
       "note": "a distribution of dsh: the tree carries dsh's own apps/cli/src/sdk-source.cordis.patch.yml, and nothing outside that copy declares a dsh manifest, a skill, or a patch"
@@ -2430,36 +2187,13 @@
       "note": "cordis plugin with no dsh manifest"
     },
     {
-      "repo": "xiaojiuop/dsh-wallpaper-studio",
-      "npm": "dsh-wallpaper-studio",
-      "sources": [
-        "npm-feed"
-      ],
-      "description": "动态壁纸 for DeepSeek Harness (DSH)：上传图片/视频做全屏壁纸，内置 Islands 浮岛皮肤，共用同一套主题色与透明度。Dynamic wallpaper + built-in Islands skin for the DSH Web GUI / DSH Desktop.",
-      "discovered": "2026-12-08",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
-      "repo": "Xiaokang-one/dsh-flow-skin",
-      "sources": [
-        "github-topic",
-        "npm-feed"
-      ],
-      "stars": 0,
-      "description": "深色液态玻璃 + 缓慢流动的蓝光背景。「设置 → 通用 → 外观」里多一张「流光」卡，和浅色/深色/跟随系统四选一。只改外观。",
-      "discovered": "2026-12-19",
-      "npm": "dsh-flow-skin",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
-      "repo": "xiaozunxi/dsh-columbina-theme",
+      "repo": "XiaoluoFoxington/dsh-deft-sapiens",
       "sources": [
         "github-topic"
       ],
       "stars": 0,
-      "description": "Columbina - Dove Beneath the Moon: an unofficial Genshin Impact fan theme for DeepSeek Harness (light + dark, animated wallpapers, plugin-market tuning).",
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
+      "description": "能工智人（Deft Sapiens）：用网页 AI 的免费对话，通过手令和粘贴循环驱动 DeepSeek Harness 的 DSH Web 插件。",
+      "discovered": "2026-12-19"
     },
     {
       "repo": "XINGRUYU33224/dsh-liquid-glass-wallpaper",
@@ -2522,6 +2256,24 @@
       "note": "same description as r0setan79/dsh-pet-60fps, listed first but with fewer stars: which is the original?"
     },
     {
+      "repo": "xyzhhhh2077/dsh-relay",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "远端接力 · Transfer DSH chat text and selected project files to a new workspace via OpenSSH SFTP.",
+      "discovered": "2026-12-19"
+    },
+    {
+      "repo": "xyzhhhh2077/dsh-trinity",
+      "sources": [
+        "github-topic"
+      ],
+      "stars": 0,
+      "description": "Trinity 多模型协作 · Run role-based DSH workflows with live progress, optional helpers and checkpoint recovery.",
+      "discovered": "2026-12-19"
+    },
+    {
       "repo": "yan-mc/ams-harness",
       "sources": [
         "github-topic"
@@ -2549,16 +2301,6 @@
       "stars": 2,
       "description": "NAZUNA (彻夜之歌) themed wallpaper-engine for DeepSeek Harness: 七草荠 mascot, moonlight-violet liquid glass. Derivative of elysia395/dsh-wallpaper-engine v0.7.1 (MIT).",
       "discovered": "2026-09-29",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
-      "repo": "yangyangxia2-lab/dsh-wallpaper-engine",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 0,
-      "description": "Local-only Wallpaper Engine gallery and video wallpaper playback for DeepSeek Harness.",
-      "discovered": "2026-12-19",
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
@@ -2613,16 +2355,6 @@
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
-      "repo": "yisiqi/dsh-theme-chatgpt",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 0,
-      "description": "ChatGPT-style two-tier sidebar theme for DeepSeek Harness",
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
       "repo": "YMoose/dsh-seam",
       "sources": [
         "github-topic"
@@ -2655,20 +2387,22 @@
     {
       "repo": "yryd/dafy-whale-theme",
       "sources": [
-        "recheck"
+        "recheck",
+        "npm-search"
       ],
       "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
+      "note": "looks like a theme; belongs in awesome-dsh-themes",
+      "description": "蓝色大肥鱼主题：DeepSeek Harness web 前端的海洋配色、游动鱼群与上升气泡，带「设置 → 海洋主题」可调面板。",
+      "npm": "dafy-whale-theme"
     },
     {
-      "repo": "YTR666-Creator/dsh-noel-skin",
+      "repo": "ytd-void-newbie/dsh-shunshouji",
       "sources": [
         "github-topic"
       ],
       "stars": 0,
-      "description": "🎄 松间初雪 · Evergreen Noël — a candlelit Christmas pine skin for DeepSeek Harness: 146 semantic tokens, original winter artwork, gentle snowfall, light/dark palettes, MIT.",
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
+      "description": "对话过程中，让AI可以顺手记个小本本",
+      "discovered": "2026-12-19"
     },
     {
       "repo": "YunxiZheng/dsh-wallpaper-background",
@@ -2678,15 +2412,6 @@
       "stars": 0,
       "description": "DeepSeek Harness plugin: use Wallpaper Engine wallpapers as the conversation background (video, live web, recorded scene).",
       "discovered": "2026-12-08",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
-      "repo": "yunyizhouId/dsh-skin-kafka",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 0,
-      "discovered": "2026-12-19",
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
@@ -2753,16 +2478,6 @@
       "note": "a distribution of dsh: the tree carries dsh's own packages/bundle/base/cordis.patch.yml, and nothing outside that copy declares a dsh manifest, a skill, or a patch"
     },
     {
-      "repo": "zhangteng0208/dsh-spacex-theme",
-      "sources": [
-        "github-topic"
-      ],
-      "stars": 0,
-      "description": "SpaceX-style black-and-white theme for the DeepSeek Harness web UI: pure-black canvas, hairline dividers, condensed uppercase display type, no shadows or gradients.",
-      "discovered": "2026-12-19",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
       "repo": "ziqianlin0208-png/dsh-plugin-registry",
       "npm": "@zi7l/dsh-plugin-registry",
       "sources": [
@@ -2773,17 +2488,6 @@
       "note": "cordis plugin with no dsh manifest"
     },
     {
-      "repo": "ZJ-Dragon/dsh-theme-endfield",
-      "npm": "@zenux/dsh-theme-endfield",
-      "sources": [
-        "npm-search",
-        "npm-feed"
-      ],
-      "description": "DeepSeek Harness web theme: the industrial editorial look of the Arknights: Endfield official site — cream paper, ink text, signal-yellow accents, zero radius. Settings persist through the DSH volatil",
-      "discovered": "2026-12-08",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
       "repo": "zus12873/dsh-cinematic-wallpaper",
       "sources": [
         "github-topic"
@@ -2791,17 +2495,6 @@
       "stars": 0,
       "description": "Cinematic intro and live wallpaper for the DeepSeek Harness (DSH) web UI: a character awakens on every page load, then stays behind the UI as an animated background with adaptive text colours.",
       "discovered": "2026-11-02",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
-      "repo": "Zyarino/dsh-prts-theme",
-      "npm": "@yunkersek/dsh-prts-theme",
-      "sources": [
-        "npm-feed",
-        "npm-search"
-      ],
-      "description": "PRTS (Arknights terminal) theme for the DeepSeek Harness Web GUI: dark palette, redrawn controls, square progress meters, PRTS dropdowns and dialogs. Always-on while enabled; the built-in appearance s",
-      "discovered": "2026-12-08",
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     }
   ]
